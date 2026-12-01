@@ -1,8 +1,8 @@
 # Catálogo In House Apps
 
-Índice curado de apps públicos da organização [In-House-Technology](https://github.com/In-House-Technology), com licença MIT, para instalar nas nuvens das empresas. Cada app tem seu próprio repositório de origem e versões em tags `vX.Y.Z`. O arquivo [`catalog.yaml`](catalog.yaml) fixa o commit aprovado de cada versão; versões aparecem em ordem semântica decrescente.
+Índice curado de apps públicos da organização [InHouse-Technology](https://github.com/InHouse-Technology), com licença MIT, para instalar nas nuvens das empresas. Cada app tem seu próprio repositório de origem e versões em tags `vX.Y.Z`. O arquivo [`catalog.yaml`](catalog.yaml) fixa o commit aprovado de cada versão; versões aparecem em ordem semântica decrescente.
 
-O índice, as origens dos apps e o [validador público](https://github.com/In-House-Technology/ihapp-tools) são MIT. O InHouseCloud é a plataforma proprietária e gerenciada onde os apps instalados rodam. O índice não contém a configuração da instalação nem os dados dos apps das empresas.
+O índice, as origens dos apps e o [validador público](https://github.com/InHouse-Technology/ihapp-tools) são MIT. O InHouseCloud é a plataforma proprietária e gerenciada onde os apps instalados rodam. O índice não contém a configuração da instalação nem os dados dos apps das empresas.
 
 ## Usar um app na sua empresa
 
@@ -14,10 +14,10 @@ Atualizações também exigem aprovação. A integração parte da versão insta
 
 Para um app feito na sua empresa, siga o [guia de publicação pelo Claude](https://inhouse.technology/cloud/docs/publish-an-app). A preparação verifica a cópia candidata. A submissão aprovada torna o código público e abre o PR para curadoria. Os passos abaixo descrevem o que a curadoria confere antes de assinar o índice.
 
-1. Publique o app em um repositório público `https://github.com/In-House-Technology/<nome>.git`, com `ihapp-catalog.yaml`, LICENSE MIT e a tag da versão. O manifesto descreve requisitos, permissões completas, pontos de configuração, changelog e migrações.
+1. Publique o app em um repositório público `https://github.com/InHouse-Technology/<nome>.git`, com `ihapp-catalog.yaml`, LICENSE MIT e a tag da versão. O manifesto descreve requisitos, permissões completas, pontos de configuração, changelog e migrações.
 2. Abra um PR neste repositório alterando `catalog.yaml`. Fixe o commit completo de 40 caracteres da tag; não use branch, HEAD ou tag no campo `commit`. Não mova tags de versões já aprovadas.
 3. Preencha o [checklist de curadoria](.github/pull_request_template.md): leitura do código, permissões compatíveis com as funções, ausência de segredos e dados reais de pessoas ou clientes, licença MIT, migrações e changelog revisados. Para a versão mais recente, nome, resumo, categorias e licença devem coincidir com o manifesto.
-4. Aguarde a CI. O [workflow de validação](.github/workflows/validate.yml) usa a action pública `In-House-Technology/ihapp-tools`, fixada por commit, em modo `index`. Ela executa `validate-index catalog.yaml --fetch --org In-House-Technology`: busca as origens públicas, verifica tags e commits e valida os manifestos.
+4. Aguarde a CI. O [workflow de validação](.github/workflows/validate.yml) usa a action pública `InHouse-Technology/ihapp-tools`, fixada por commit, em modo `index`. Ela executa `validate-index catalog.yaml --fetch --org InHouse-Technology`: busca as origens públicas, verifica tags e commits e valida os manifestos.
 5. O proprietário `@cavaestoca`, definido em CODEOWNERS, revisa e aprova o PR. Registre o e-mail do aprovador em `approved_by` e a data ISO em `approved_at`. Somente depois da aprovação faça o merge.
 
 Configure a proteção de `main` no GitHub para exigir a CI e revisão dos code owners. O arquivo CODEOWNERS identifica o responsável; a proteção da branch torna a aprovação obrigatória.
