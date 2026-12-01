@@ -16,7 +16,7 @@ if (!/^[a-z0-9][a-z0-9-]{2,40}$/.test(keyId || '') || (flag && (flag !== '--back
   console.error('usage: node scripts/new-signing-key.mjs <key-id> [--backup <path>]');
   process.exit(2);
 }
-const repo = 'In-House-Technology/catalog', env = 'catalog-signing';
+const repo = 'InHouse-Technology/catalog', env = 'catalog-signing';
 const { privateKey, publicKey } = generateKeyPairSync('ed25519');
 const pem = privateKey.export({ type: 'pkcs8', format: 'pem' });
 const gh = (args, input) => {

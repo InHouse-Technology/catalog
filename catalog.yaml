@@ -6,18 +6,14 @@ apps:
     categories:
       - compras
       - aprovacoes
-    repository: https://github.com/In-House-Technology/requisicao-compras.git
+    repository: https://github.com/InHouse-Technology/requisicao-compras.git
     tag_prefix: v
     license: MIT
     versions:
-      - version: 1.0.1
-        commit: bb2f99101e2838f59cf5bcc837a48228237ca52c
+      - version: 1.0.2
+        commit: 5c4adfb11c79713bc8ebf9f4b3935944f5377dcb
         approved_by: cava@estoca.com.br
-        approved_at: '2026-11-10'
-      - version: 1.0.0
-        commit: 88f88fa4e03649a99e4b7a1210c0a26938f0c2c8
-        approved_by: cava@estoca.com.br
-        approved_at: '2026-11-09'
+        approved_at: '2026-12-01'
   - id: cava-industries/reembolso-despesas
     name: Reembolso de despesas
     summary: Registro de despesas para reembolso com aprovação do gestor e acompanhamento do status.
@@ -25,10 +21,10 @@ apps:
     categories:
       - financeiro
       - aprovacoes
-    repository: https://github.com/In-House-Technology/cava-industries-reembolso-despesas.git
+    repository: https://github.com/InHouse-Technology/cava-industries-reembolso-despesas.git
     tag_prefix: v
     versions:
-      - version: 1.0.0
-        commit: 8311d35030453716c660dc1a656d9bc77c130af7
+      - version: 1.0.1
+        commit: a37c5e61b2cf33110203936ab239ecc57d6f0815
         approved_by: cava@estoca.com.br
-        approved_at: '2026-11-10'
+        approved_at: '2026-12-01'
